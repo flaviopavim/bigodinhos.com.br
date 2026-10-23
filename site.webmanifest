@@ -1,0 +1,13 @@
+{
+  "name": "Bigodinho's House",
+  "short_name": "Bigodinhos",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCE9ED",
+  "theme_color": "#FCE9ED",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
